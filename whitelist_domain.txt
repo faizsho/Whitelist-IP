@@ -55,3 +55,4 @@ mitra.tokopedia.com
 .shopee.
 .shopeemobile.
 .m.media-amazon.com
+.google.com
